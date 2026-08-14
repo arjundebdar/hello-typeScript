@@ -17,8 +17,8 @@ let userInfo = {
     name: "Amina",
     email: "Not provided"
 };
-let { name, email } = userInfo;
-console.log(`Name : ${name}, Email : ${email}`);
+let { name: userName, email } = userInfo;
+console.log(`Name : ${userName}, Email : ${email}`);
 function even(num) {
     if (num % 2 === 0) {
         return true;
@@ -43,25 +43,10 @@ function isPositive(num) {
 }
 ;
 console.log(isPositive(8));
+// Problem 1 — Merge Arrays
 let userNameInfo = undefined;
 let displayName = userNameInfo ?? "Guest";
 console.log(displayName);
-// 1. Rest Operator ...
-function sum(...number) {
-    let total = 0;
-    for (let num of number) {
-        total += num;
-    }
-    return total;
-}
-console.log(sum(10, 20, 30));
-// Rest with normal parameters
-let x = 80;
-function sumAll(first, ...number) {
-    let total = 0;
-    for (let num of number) {
-        total = total + first + num;
-    }
-    return total;
-}
-console.log(sum(x, 20, 30));
+// Problem 2 — Add at Beginning
+let numbers = [20, 30, 40];
+console.log(numbers);

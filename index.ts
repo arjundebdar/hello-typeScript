@@ -27,8 +27,8 @@ let userInfo: {
     name: "Amina",
     email: "Not provided"
 };
-let { name, email } = userInfo;
-console.log(`Name : ${name}, Email : ${email}`)
+let { name: userName, email } = userInfo;
+console.log(`Name : ${userName}, Email : ${email}`)
 
 function even(num: number): boolean {
     if (num % 2 === 0) {
@@ -52,45 +52,19 @@ console.log(sumAllNumber(1, 2, 3, 4))
 let arr1: number[] = [1, 2, 3]
 let arr2: number[] = [4, 5, 6];
 let arr3: number[] = [...arr1, ...arr2];
-
 console.log(arr3)
 
 function isPositive(num: number): string {
     return num > 0 ? "Positive" : "Negative"
 };
-
 console.log(isPositive(8))
 
+
+// Problem 1 — Merge Arrays
 let userNameInfo: string | undefined = undefined;
-
 let displayName = userNameInfo ?? "Guest"
-
 console.log(displayName)
 
-
-// 1. Rest Operator ...
-
-function sum(...number: number[]): number {
-    let total = 0;
-    for (let num of number) {
-        total += num;
-    }
-    return total;
-}
-
-console.log(sum(10, 20, 30));
-
-
-// Rest with normal parameters
-let x = 80;
-
-function sumAll(first: number, ...number: number[]): number {
-    let total = 0;
-    for (let num of number) {
-        total = total + first + num;
-    }
-
-    return total;
-}
-
-console.log(sum(x, 20, 30));
+// Problem 2 — Add at Beginning
+let numbers: number[] = [20, 30, 40];
+console.log(numbers)
